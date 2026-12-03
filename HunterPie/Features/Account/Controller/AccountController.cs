@@ -29,6 +29,8 @@ internal class AccountController(
 
         if (account is { })
             UpdateViewModels(account);
+
+        menuViewModel.IsLoading = false;
     }
 
     private async void OnAvatarChange(object? sender, AccountAvatarEventArgs e)

@@ -11,5 +11,5 @@ using System.Windows;
                                               // app, or any theme specific resource dictionaries)
 )]
 
-[assembly: AssemblyVersion("2.14.0.472")]
-[assembly: AssemblyFileVersion("2.14.0.472")]
+[assembly: AssemblyVersion("2.14.0.475")]
+[assembly: AssemblyFileVersion("2.14.0.475")]
