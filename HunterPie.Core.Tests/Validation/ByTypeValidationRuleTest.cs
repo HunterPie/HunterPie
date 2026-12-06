@@ -47,23 +47,26 @@ public class ByTypeValidationRuleTest
     }
 
     [TestMethod]
-    public void Validate_Double_ShouldRejectTheForeignDecimalSeparatorMixedWithGrouping()
+    public void Validate_Double_ShouldRejectTheForeignDecimalSeparator()
     {
         var rule = new ByTypeValidationRule { ValidationType = typeof(double) };
 
-        var result = rule.Validate("5,0,2", CultureInfo.GetCultureInfo("pt-BR"));
+        var result = rule.Validate("50.25", CultureInfo.GetCultureInfo("pt-BR"));
 
         Assert.IsFalse(result.IsValid);
     }
 
-    [TestMethod]
-    public void Validate_Int32_ShouldUseTheProvidedCulture()
+    [DataTestMethod]
+    [DataRow(typeof(int))]
+    [DataRow(typeof(long))]
+    public void Validate_Integer_ShouldUseTheNegativeSignOfTheProvidedCulture(Type type)
     {
-        var rule = new ByTypeValidationRule { ValidationType = typeof(int) };
+        var rule = new ByTypeValidationRule { ValidationType = type };
+        var culture = (CultureInfo)CultureInfo.InvariantCulture.Clone();
+        culture.NumberFormat.NegativeSign = "~";
 
-        var result = rule.Validate("123456", CultureInfo.GetCultureInfo("de-DE"));
-
-        Assert.IsTrue(result.IsValid);
+        Assert.IsTrue(rule.Validate("~5", culture).IsValid);
+        Assert.IsFalse(rule.Validate("~5", CultureInfo.InvariantCulture).IsValid);
     }
 
     [TestMethod]
