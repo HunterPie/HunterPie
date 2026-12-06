@@ -26,6 +26,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HunterPie.Platforms", "Hunt
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HunterPie.Playground", "HunterPie.Playground\HunterPie.Playground.csproj", "{4C33717E-803B-457D-B7DE-2C73DD62EBE1}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HunterPie.UI.Tests", "HunterPie.UI.Tests\HunterPie.UI.Tests.csproj", "{13714DED-0271-4007-899B-D2A874E38B32}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -201,6 +203,24 @@ Global
 		{4C33717E-803B-457D-B7DE-2C73DD62EBE1}.Release|x64.Build.0 = Release|Any CPU
 		{4C33717E-803B-457D-B7DE-2C73DD62EBE1}.Release|x86.ActiveCfg = Release|Any CPU
 		{4C33717E-803B-457D-B7DE-2C73DD62EBE1}.Release|x86.Build.0 = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Debug|x64.Build.0 = Debug|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Debug|x86.Build.0 = Debug|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Deploy|Any CPU.ActiveCfg = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Deploy|Any CPU.Build.0 = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Deploy|x64.ActiveCfg = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Deploy|x64.Build.0 = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Deploy|x86.ActiveCfg = Debug|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Deploy|x86.Build.0 = Debug|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Release|x64.ActiveCfg = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Release|x64.Build.0 = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Release|x86.ActiveCfg = Release|Any CPU
+		{13714DED-0271-4007-899B-D2A874E38B32}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

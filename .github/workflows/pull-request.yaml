@@ -33,7 +33,7 @@ jobs:
       run: dotnet build HunterPie --nologo -v q --property WarningLevel=0 /clp:ErrorsOnly
 
     - name: Run unit tests
-      run: dotnet test *.Tests
+      run: for project in *.Tests; do dotnet test "$project" || exit 1; done
 
     - name: Run formatter
       run: dotnet format --verify-no-changes

@@ -2,8 +2,9 @@ using HunterPie.UI.Architecture.Validation;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using System;
 using System.Globalization;
+using System.Windows.Controls;
 
-namespace HunterPie.Core.Tests.Validation;
+namespace HunterPie.UI.Tests.Architecture.Validation;
 
 [TestClass]
 public class ByTypeValidationRuleTest
@@ -17,7 +18,7 @@ public class ByTypeValidationRuleTest
     {
         var rule = new ByTypeValidationRule { ValidationType = typeof(double) };
 
-        var result = rule.Validate(input, CultureInfo.GetCultureInfo(culture));
+        ValidationResult result = rule.Validate(input, CultureInfo.GetCultureInfo(culture));
 
         Assert.IsTrue(result.IsValid);
     }
@@ -31,7 +32,7 @@ public class ByTypeValidationRuleTest
         var rule = new ByTypeValidationRule { ValidationType = typeof(double) };
         var cultureInfo = CultureInfo.GetCultureInfo(culture);
 
-        var result = rule.Validate(input.ToString(cultureInfo), cultureInfo);
+        ValidationResult result = rule.Validate(input.ToString(cultureInfo), cultureInfo);
 
         Assert.IsTrue(result.IsValid);
     }
@@ -41,7 +42,7 @@ public class ByTypeValidationRuleTest
     {
         var rule = new ByTypeValidationRule { ValidationType = typeof(double) };
 
-        var result = rule.Validate("abc", CultureInfo.GetCultureInfo("pt-BR"));
+        ValidationResult result = rule.Validate("abc", CultureInfo.GetCultureInfo("pt-BR"));
 
         Assert.IsFalse(result.IsValid);
     }
@@ -51,7 +52,7 @@ public class ByTypeValidationRuleTest
     {
         var rule = new ByTypeValidationRule { ValidationType = typeof(double) };
 
-        var result = rule.Validate("50.25", CultureInfo.GetCultureInfo("pt-BR"));
+        ValidationResult result = rule.Validate("50.25", CultureInfo.GetCultureInfo("pt-BR"));
 
         Assert.IsFalse(result.IsValid);
     }
